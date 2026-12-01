@@ -5,6 +5,15 @@
     <link>https://rockiestar-com.github.io/heeler-mac/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>0.1.25</title>
+      <pubDate>Tue, 01 Dec 2026 21:29:54 GMT</pubDate>
+      <sparkle:version>2026120121</sparkle:version>
+      <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/rockiestar-com/heeler-mac/releases/tag/v0.1.25</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/rockiestar-com/heeler-mac/releases/download/v0.1.25/Heeler-0.1.25.zip" sparkle:edSignature="FuvIP6gfFrPObrBzvuRzkUiCgCFNi6sy1aluRZFAzWkRm5+r57bDRCouAYd7Fj/WGuMUTTGPl83RNY6QJN8CDw==" length="23852074" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.1.23</title>
       <pubDate>Wed, 25 Nov 2026 12:53:46 GMT</pubDate>
       <sparkle:version>2026112512</sparkle:version>
